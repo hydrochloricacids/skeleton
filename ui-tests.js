@@ -18,7 +18,7 @@ async function runUITests() {
 
         // Test 1: Homepage loads correctly
         console.log('Test 1: Loading homepage...');
-        await driver.get('http://localhost:3000');
+        await driver.get('http://host.docker.internal:3000');
         const title = await driver.getTitle();
         console.log(`Page title: ${title}`);
 
